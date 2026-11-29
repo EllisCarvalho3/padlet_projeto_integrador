@@ -560,13 +560,6 @@ O desenvolvimento envolveu etapas de:
 
 ---
 
-# Equipe
-- Álvaro Guedes
-- Anna Lívia Guimarães
-- Ellis Xavier
-- Gustavo Tolentino
-- João Gabriel Tunes
-
 ## Orientador
 
 - Prof. Woquiton Lima Fernandes
